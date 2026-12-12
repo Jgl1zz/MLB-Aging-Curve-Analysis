@@ -1,0 +1,16 @@
+Archetype,Minimum Pairs,Youngest Age,Oldest Age,Peak Age,Boundary Peak
+Overall MLB,10,21,36,25.0,False
+Overall MLB,20,22,36,25.0,False
+Overall MLB,30,22,36,25.0,False
+Power hitters,10,23,36,26.0,False
+Power hitters,20,23,36,26.0,False
+Power hitters,30,24,36,26.0,False
+Contact hitters,10,23,36,23.0,True
+Contact hitters,20,24,36,24.0,True
+Contact hitters,30,24,36,24.0,True
+Speedsters,10,22,36,25.0,False
+Speedsters,20,23,36,23.0,True
+Speedsters,30,23,35,23.0,True
+Defensive specialists,10,22,36,24.0,False
+Defensive specialists,20,23,33,24.0,False
+Defensive specialists,30,24,33,24.0,True

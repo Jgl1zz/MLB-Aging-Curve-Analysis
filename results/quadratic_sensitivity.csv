@@ -1,0 +1,46 @@
+Archetype,Start Age,End Age,Peak Age,Valid Peak
+Overall MLB,21,34,24.551067459222953,True
+Overall MLB,21,35,24.1940440202221,True
+Overall MLB,21,36,24.162267561606363,True
+Overall MLB,22,34,24.4753696422747,True
+Overall MLB,22,35,24.08032130683578,True
+Overall MLB,22,36,24.057574659403304,True
+Overall MLB,23,34,24.490136565102826,True
+Overall MLB,23,35,24.024367211466178,True
+Overall MLB,23,36,24.004364094208523,True
+Power hitters,21,34,26.05977536778177,True
+Power hitters,21,35,25.917886428651737,True
+Power hitters,21,36,25.94911855248592,True
+Power hitters,22,34,25.951842323371945,True
+Power hitters,22,35,25.77034173535424,True
+Power hitters,22,36,25.826027920107432,True
+Power hitters,23,34,26.028109858087117,True
+Power hitters,23,35,25.809161545258103,True
+Power hitters,23,36,25.86894568502076,True
+Contact hitters,21,34,25.45762561307648,True
+Contact hitters,21,35,25.089871400776136,True
+Contact hitters,21,36,25.240599323422522,True
+Contact hitters,22,34,25.285114099791983,True
+Contact hitters,22,35,24.86614847029074,True
+Contact hitters,22,36,25.07011535875307,True
+Contact hitters,23,34,25.02678209943547,True
+Contact hitters,23,35,24.5241727646631,True
+Contact hitters,23,36,24.822711818961096,True
+Speedsters,21,34,23.651821425319262,True
+Speedsters,21,35,22.692864241544463,True
+Speedsters,21,36,22.31972050792852,True
+Speedsters,22,34,23.280538799842965,True
+Speedsters,22,35,22.060927616827335,True
+Speedsters,22,36,21.64848878587245,False
+Speedsters,23,34,22.692993815459683,False
+Speedsters,23,35,21.00736346104606,False
+Speedsters,23,36,20.554115267645855,False
+Defensive specialists,21,34,23.68544447079252,True
+Defensive specialists,21,35,23.256010207590045,True
+Defensive specialists,21,36,23.31906100437928,True
+Defensive specialists,22,34,23.427244228252373,True
+Defensive specialists,22,35,22.933888509747682,True
+Defensive specialists,22,36,23.048379488068644,True
+Defensive specialists,23,34,23.146241246365882,True
+Defensive specialists,23,35,22.51863030198702,False
+Defensive specialists,23,36,22.7239233336017,False
